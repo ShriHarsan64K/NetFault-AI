@@ -565,9 +565,8 @@ MIT License — see [LICENSE](LICENSE) file
 ---
 
 ## 👥 Team
-
-**Solo Developer Submission**  
-Built for TANFINET Hackathon 2025
+  
+Built in TANFINET Hackathon 2025
 
 ---
 
@@ -585,8 +584,8 @@ Built for TANFINET Hackathon 2025
 ## 📧 Contact
 
 For questions or demo requests:
-- **GitHub Issues:** [Create an issue](https://github.com/username/NetFaultAI/issues)
-- **Email:** your.email@example.com
+- **GitHub Issues:** [Create an issue](https://github.com/ShriHarsan64K/NetFaultAI/issues)
+- **Email:** shriharsang@gmail.com
 
 ---
 
