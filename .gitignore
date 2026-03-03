@@ -1,0 +1,69 @@
+# ── Virtual Environment ────────────────────────────────────────────────────────
+venv/
+.venv/
+env/
+.env/
+
+# ── Python cache ───────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+
+# ── Mininet live_export — runtime-generated, never commit ─────────────────────
+mininet_digital_twin/live_export/*.csv
+mininet_digital_twin/live_export/*.json
+mininet_digital_twin/live_export/*.log
+# Keep the folder itself via .gitkeep — do NOT ignore that file
+
+# ── Runtime logs and state files ──────────────────────────────────────────────
+*.log
+telemetry_agent.log
+active_faults.json
+fault_overrides.json
+current_telemetry.csv
+
+# ── Jupyter Notebooks checkpoints ─────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ── OS / Editor junk ──────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── Distribution / packaging ──────────────────────────────────────────────────
+dist/
+build/
+*.egg-info/
+*.egg
+MANIFEST
+
+# ── Test / coverage artifacts ─────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+*.cover
+
+# ── Environment / secrets ─────────────────────────────────────────────────────
+.env
+.env.local
+secrets.json
+
+# ── Streamlit ─────────────────────────────────────────────────────────────────
+.streamlit/secrets.toml
+
+# ── Large generated data (keep source CSVs, ignore generated outputs) ─────────
+data/topology_visualization.png
+data/nlp_accuracy.png
+data/anomaly_scores.png
+data/blast_radius_chart.png
+data/test_map_normal.html
+data/test_map_fault.html
+
