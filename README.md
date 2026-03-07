@@ -598,6 +598,6 @@ For questions or demo requests:
 - [ ] Real-time streaming telemetry via gRPC
 - [ ] Expand to All India BharatNet (250,000+ GPs)
 
----
+-----
 
 **NetFaultAI** — Bringing AI-powered automation to India's digital infrastructure 🇮🇳
